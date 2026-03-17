@@ -1,0 +1,5 @@
+{
+  "name": "CTF-Builder",
+  "description": "A beginner-friendly Capture The Flag platform for building and hosting security competitions.",
+  "requestFramePermissions": []
+}
